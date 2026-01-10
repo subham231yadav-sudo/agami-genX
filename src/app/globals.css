@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-blue: #00f3ff;
+  --color-neon-green: #0aff00;
+  --font-orbitron: 'Orbitron', sans-serif;
+  
+  --shadow-neon: 0 0 10px #00f3ff, 0 0 20px #00f3ff;
+  --shadow-neon-green: 0 0 10px #0aff00, 0 0 20px #0aff00;
+  --shadow-neon-blue-box: 0 0 15px rgba(0, 243, 255, 0.3);
+}
+
+:root {
+  --background: #050510;
+  --foreground: #ededed;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+.bg-scanline {
+    background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0) 50%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0.2));
+    background-size: 100% 4px;
+}
