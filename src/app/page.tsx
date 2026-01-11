@@ -1,20 +1,42 @@
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
-import BookingForm from "@/components/BookingForm";
-import LocationMap from "@/components/LocationMap";
+// BookingForm and LocationMap are now used inside BookAndMap
+import TrustTech from "@/components/TrustTech";
+import ComparisonSlider from "@/components/ComparisonSlider";
+import Reviews from "@/components/Reviews";
+
+import FAQ from "@/components/FAQ";
+import BookAndMap from "@/components/BookAndMap";
+
+import { Reveal } from "@/components/Reveal";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#050510] text-white overflow-hidden">
+    <main className="min-h-screen bg-[#050510] text-white overflow-hidden scroll-smooth">
       <Hero />
-      <Services />
-      <BookingForm />
-      <LocationMap />
+      <Reveal>
+        <TrustTech />
+      </Reveal>
 
-      <footer className="py-8 text-center border-t border-gray-800 text-gray-500 text-sm">
-        <p>&copy; 2026 Agami GenX. All rights reserved.</p>
-        <p className="mt-2 text-xs">Transforming the present, driving the future.</p>
-      </footer>
+      <Reveal>
+        <Services />
+      </Reveal>
+
+      <Reveal>
+        <ComparisonSlider />
+      </Reveal>
+
+      <Reveal>
+        <Reviews />
+      </Reveal>
+
+      <Reveal>
+        <BookAndMap />
+      </Reveal>
+
+      <Reveal>
+        <FAQ />
+      </Reveal>
     </main>
   );
 }

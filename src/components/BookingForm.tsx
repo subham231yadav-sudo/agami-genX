@@ -69,13 +69,18 @@ const BookingForm = () => {
 
                     <div>
                         <label className="block text-sm font-medium text-gray-300 mb-1">Phone Number</label>
-                        <input
-                            type="tel"
-                            className={`w-full bg-gray-800 border ${errors.phone ? 'border-red-500' : 'border-gray-700'} rounded-lg px-4 py-2 focus:outline-none focus:border-neon-blue transition-colors text-white`}
-                            placeholder="+1 (555) 000-0000"
-                            value={formData.phone}
-                            onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        />
+                        <div className="flex">
+                            <span className="inline-flex items-center px-3 rounded-l-lg border border-r-0 border-gray-700 bg-gray-800 text-gray-400 text-sm">
+                                +91
+                            </span>
+                            <input
+                                type="tel"
+                                className={`w-full bg-gray-800 border ${errors.phone ? 'border-red-500' : 'border-gray-700'} rounded-r-lg px-4 py-2 focus:outline-none focus:border-neon-blue transition-colors text-white`}
+                                placeholder="99999 99999"
+                                value={formData.phone}
+                                onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                            />
+                        </div>
                         {errors.phone && <p className="text-red-500 text-xs mt-1">{errors.phone}</p>}
                     </div>
 
@@ -85,6 +90,7 @@ const BookingForm = () => {
                             type="date"
                             className={`w-full bg-gray-800 border ${errors.date ? 'border-red-500' : 'border-gray-700'} rounded-lg px-4 py-2 focus:outline-none focus:border-neon-blue transition-colors text-white`}
                             value={formData.date}
+                            min={new Date().toISOString().split('T')[0]}
                             onChange={(e) => setFormData({ ...formData, date: e.target.value })}
                         />
                         {errors.date && <p className="text-red-500 text-xs mt-1">{errors.date}</p>}
