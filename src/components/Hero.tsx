@@ -7,16 +7,7 @@ const Hero = () => {
             <div className="absolute inset-0 z-0">
                 <div className="absolute inset-0 bg-gradient-to-b from-black/20 to-gray-900" />
 
-                {/* Cinematic Background Video */}
-                <video
-                    autoPlay
-                    loop
-                    muted
-                    playsInline
-                    className="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-luminosity"
-                >
-                    <source src="https://lh3.googleusercontent.com/notebooklm/AG60hOrR-MBc1ubSGVnQsExq2WWKFWeo9qfGBhPWpcbrp9a-4ZQ6IBI0kfEK2r_VuvsjsY33SGbXLXbNIC6uf2_WENxYo8Lf9Sv4BoOFGGhS2KfJTyYTQfkF3tp7QXeTrYUFNffH3G7Run59VRIo1VRuTJgmTzJF1g=m22?authuser=0" type="video/mp4" />
-                </video>
+
 
                 {/* Scanning Line */}
                 <div className="absolute w-full h-1 bg-neon-blue/50 shadow-[0_0_20px_#00f3ff] animate-scan opacity-50 z-10" />
